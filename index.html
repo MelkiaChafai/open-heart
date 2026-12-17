@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قلب مفتوح</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #1a1625;
+      color: #f8e8d4;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      padding: 20px;
+      max-width: 650px;
+      width: 100%;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+    }
+    img {
+      width: 100%;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    img:hover {
+      transform: scale(1.02);
+    }
+    button {
+      margin-top: 16px;
+      padding: 10px 24px;
+      background: #d49b54;
+      color: #1a1625;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    #message {
+      margin-top: 14px;
+      font-size: 16px;
+      min-height: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>قلب مفتوح</h1>
+    <img src="978-3-319-33201-7.webp" alt="قلب مفتوح" onclick="showMessage()">
+    <br>
+    <button onclick="showMessage()">اضغط هنا</button>
+    <p id="message"></p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerText = "أهلاً بك! هذه الصفحة التفاعلية تعمل الآن بشكل حقيقي على GitHub.";
+    }
+  </script>
+</body>
+</html>
